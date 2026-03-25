@@ -1,6 +1,10 @@
-# docx-export
+# ai2docx
 
-将 AI 生成的文案（HTML / Markdown / 纯文本）一键转为**格式统一的 Word 文档**，下载即用，无需手动调样式。
+> AI Content → Formatted Word Document
+
+将 AI 生成的文案（HTML / Markdown / 纯文本）一键转为**格式统一的 Word 文档（.docx）**，下载即用，无需手动调样式。
+
+**适用场景：** ChatGPT / 豆包 / HiAgent 等大模型输出的内容，直接转成排版规范的公文或推文 Word 文档。
 
 ## 快速启动
 
